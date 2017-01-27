@@ -61,3 +61,17 @@ Once your finished, simply push your changes. You might be prompted for a new br
 * Provide a title and summary of the changes to make reviewing easier
 * Submit
 * Somebody will then review your changes and either approve and merge them, or comment with more information.
+
+# What not to edit
+It is impossible to completely break something, as all changes can be undone. In general though, there are a few things you shouldn't edit unless you have some experience. 
+The directories that should be avoided are:
+
+* .travis
+* _bin/
+* _includes/
+* _layouts/
+* assets/css/
+* assets/js/
+* assets/scss/
+* gulp/
+* All the files in the root directory

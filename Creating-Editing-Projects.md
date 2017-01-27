@@ -2,13 +2,13 @@
 
 # Creating projects
 * Create new `.md` file in the correct directory
-* Edit [front matter]
+* Edit [front matter](https://github.com/NottinghamSRN/NottinghamSRN/wiki/Creating-Editing-Projects#front-matter)
 * Add body of content
 * Save and commit changes
 
 # Editing projects
 * Locate correct `.md` file
-* Update [front matter]
+* Update [front matter](https://github.com/NottinghamSRN/NottinghamSRN/wiki/Creating-Editing-Projects#front-matter)
 * Update body of content
 * Save and commit changes
 

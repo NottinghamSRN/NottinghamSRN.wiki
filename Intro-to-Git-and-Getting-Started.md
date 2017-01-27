@@ -50,6 +50,7 @@ You've made some changes, wonderful! But theres a few steps left:
 * Commit changes
  * Add a helpful title so everyone can tell whats happened at a glance.
  * If you feel a longer description is needed, add that in the body.
+ * If this references a specific [issue](https://github.com/NottinghamSRN/NottinghamSRN/issues), include the issue number so it links back correctly (e.g. `#3`)
 
 You can repeat this process as often as you like. In general you want to commit any complete set of changes, say add a project with all of the assets. If you had multiple projects to be added you might want to do this in multiple commits.
 

@@ -27,3 +27,10 @@ timeframe: Before easter
 places: 2
 ---
 ```
+
+# Editors notes
+Unless there is a very good reason file names should not contain spaces, and they should be replaced with a single dash `-`. Using spaces will result in a url similar to `/file%20name/` which is ugly compared to `/file-name/`
+
+In addition strings in the [front matter](#front-matter) must be encased in appropriate quote marks (usually `"`) or escaped if they contain special characters (such as `:`).
+
+Neither of these two issues will be caught be htmltest.
